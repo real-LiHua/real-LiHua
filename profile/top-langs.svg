@@ -130,7 +130,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="74.08"
+          width="74.06"
           height="8"
           fill="#3572A5"
         />
@@ -138,9 +138,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="74.08"
+          x="74.06"
           y="0"
-          width="73.67"
+          width="73.66"
           height="8"
           fill="#3178c6"
         />
@@ -148,9 +148,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="147.75"
+          x="147.72"
           y="0"
-          width="32.65"
+          width="32.64"
           height="8"
           fill="#f1e05a"
         />
@@ -158,9 +158,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="180.4"
+          x="180.36"
           y="0"
-          width="25.09"
+          width="25.08"
           height="8"
           fill="#dea584"
         />
@@ -168,9 +168,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="205.49"
+          x="205.44"
           y="0"
-          width="16.13"
+          width="16.18"
           height="8"
           fill="#ff5a03"
         />
@@ -248,7 +248,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 29.47%
+        TypeScript 29.46%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -269,7 +269,7 @@
     <g class="stagger" style="animation-delay: 1050ms">
       <circle cx="5" cy="6" r="5" fill="#ff5a03" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Astro 6.45%
+        Astro 6.47%
       </text>
     </g>
   </g><g transform="translate(0, 125)">
